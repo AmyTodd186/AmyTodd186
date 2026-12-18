@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello there, I'm AmyTodd186 📝
 
-<!--
-**AmyTodd186/AmyTodd186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer. Code is poetry.
 
-Here are some ideas to get you started:
+> iOS developer | Zig. Always shipping something. Enjoys mechanical keyboards and puzzles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🗣️ Native Ukrainian, conversational Malay
+- 🌱 Learning Spanish and Lithuanian
+- 📍 Based in Miami, US
+- 🔭 Currently building a notes app
+
+### Right now
+
+- 🔨 Building a notes app
+- 📚 Learning Dart and C
+
+### Toolbox
+
+`Go & Docker` · `Go` · `Rust & WebAssembly` · `Rust` · `Java` · `Python, Go & Rust`
